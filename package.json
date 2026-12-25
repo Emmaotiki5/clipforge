@@ -1,0 +1,10 @@
+{
+  "name": "clipforge",
+  "version": "1.0.0",
+  "description": "Lightweight dark Fluent Windows clipboard history and pinned snippet manager",
+  "main": "src/main/main.js",
+  "scripts": { "start": "electron ." },
+  "keywords": ["clipboard", "snippets", "productivity", "windows", "electron"],
+  "license": "MIT",
+  "devDependencies": { "electron": "^35.0.0" }
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self';" />
+  <title>ClipForge</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="titlebar">
+    <div class="brand"><div class="brand-icon">CF</div><span class="brand-name">ClipForge</span><span class="brand-sub">Clipboard &amp; Snippets</span></div>
+  </header>
+  <main class="main">
+    <div class="toolbar">
+      <input id="searchInput" class="search" type="text" placeholder="Search clipboard history…" />
+      <div class="pills" id="filterPills">
+        <button class="pill active" data-f="all">All</button>
+        <button class="pill" data-f="pinned">Pinned</button>
+        <button class="pill" data-f="url">URL</button>
+        <button class="pill" data-f="code">Code</button>
+        <button class="pill" data-f="text">Text</button>
+      </div>
+      <button class="btn btn-ghost" id="clearBtn">Clear Unpinned</button>
+    </div>
+    <div id="list" class="list"></div>
+  </main>
+  <div class="toast-stack" id="toastStack"></div>
+  <script src="app.js"></script>
+</body>
+</html>
